@@ -87,6 +87,7 @@ summary = "Several docks per screen edge in separate alignment slots (stacked on
 
 [[entry]]
 branch = "mine:dmenu-keybind-multi-select"
+pr = 4878
 summary = "Apply dmenu --keybind accepts to every row checked with --multi-select"
 
 [[exclude]]
