@@ -8,6 +8,7 @@
       "bar-size-units": "917d8e201a9181aa519d06668965946b15416e5a",
       "calendar-task-markers": "f26297714b6045d8df9e72b760378d519d7b126e",
       "disk-usage-percent-free": "9bb32173e6e8afb7e3fa8b73c4d96afa5fe127c6",
+      "dmenu-keybind-multi-select": "f614ee914306d5ce5dbe453a5898f0a79fb9c0d3",
       "dock-edge-slots": "4703ae51d8159d3dcac95172c3bda8532cf56f69",
       "dock-peek-tray": "ba578f03f756f3b0e3802603038737ef3b422b17",
       "hyprland-minimized-bucket": "e27ebed1127860f3767014cd065e6b6d2f319240",
@@ -25,13 +26,13 @@
   },
   "build": {
     "protocol": 1,
-    "generated": "2026-11-19T21:02:07.682868732+00:00",
+    "generated": "2026-12-30T09:50:41.839481056+00:00",
     "base": "6eb4f4a4dc8d359160848aba420322cbd169227e",
-    "commit": "9b9da5a791f0f6ec881ea71405b879e53859df0a",
-    "pre_provenance_commit": "9b9da5a791f0f6ec881ea71405b879e53859df0a",
-    "tree": "70086fa0264ee5c2cce2fab823be676180b79282",
-    "built_tree": "70086fa0264ee5c2cce2fab823be676180b79282",
-    "previous_tree": "75691820a2e26b91dc0e5abe3fab8fbd392056dc",
+    "commit": "2728f75668fa11fef5672cf723149da7650892c1",
+    "pre_provenance_commit": "2728f75668fa11fef5672cf723149da7650892c1",
+    "tree": "227d6d7e6f2c670ee9cdc62c0a68047eb8d93128",
+    "built_tree": "227d6d7e6f2c670ee9cdc62c0a68047eb8d93128",
+    "previous_tree": "70086fa0264ee5c2cce2fab823be676180b79282",
     "tree_changed": true,
     "conflicts": 6,
     "manifest_entries": [
@@ -144,6 +145,12 @@
         "kind": "branch",
         "source": "mine:dock-edge-slots",
         "pin": "4703ae51d8159d3dcac95172c3bda8532cf56f69"
+      },
+      {
+        "name": "dmenu-keybind-multi-select",
+        "kind": "branch",
+        "source": "mine:dmenu-keybind-multi-select",
+        "pin": "f614ee914306d5ce5dbe453a5898f0a79fb9c0d3"
       }
     ],
     "results": [
@@ -292,6 +299,13 @@
       {
         "name": "dock-edge-slots",
         "oid": "4703ae51d8159d3dcac95172c3bda8532cf56f69",
+        "status": "merged",
+        "conflicted": false,
+        "resolutions": []
+      },
+      {
+        "name": "dmenu-keybind-multi-select",
+        "oid": "f614ee914306d5ce5dbe453a5898f0a79fb9c0d3",
         "status": "merged",
         "conflicted": false,
         "resolutions": []

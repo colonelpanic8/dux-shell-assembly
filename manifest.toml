@@ -85,6 +85,10 @@ summary = "Minimized windows bar/dock widget (stacked on hyprland-minimized-buck
 branch = "mine:dock-edge-slots"
 summary = "Several docks per screen edge in separate alignment slots (stacked on dock-peek-tray)"
 
+[[entry]]
+branch = "mine:dmenu-keybind-multi-select"
+summary = "Apply dmenu --keybind accepts to every row checked with --multi-select"
+
 [[exclude]]
 branch = "mine:tray-target-ordering"
 reason = "landed upstream as PR #4109 (squash-merged 2026-11-05); merge is empty on base 32d6c430"
